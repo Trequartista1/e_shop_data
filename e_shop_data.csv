@@ -1,0 +1,21 @@
+date,category,units_sold,revenue_usd,traffic_source
+2024-09-01,Electronics,15,1500,Direct
+2024-09-01,Clothing,30,750,Organic Search
+2024-09-02,Books,20,300,Social Media
+2024-09-02,Electronics,10,1200,Direct
+2024-09-03,Furniture,5,500,Google Ads
+2024-09-03,Clothing,25,625,Direct
+2024-09-04,Books,18,270,Organic Search
+2024-09-04,Electronics,8,960,Social Media
+2024-09-05,Furniture,12,1200,Google Ads
+2024-09-05,Clothing,22,550,Social Media
+2024-09-06,Books,25,375,Organic Search
+2024-09-06,Electronics,7,840,Direct
+2024-09-07,Furniture,6,600,Google Ads
+2024-09-07,Clothing,28,700,Social Media
+2024-09-08,Books,15,225,Organic Search
+2024-09-08,Electronics,11,1320,Direct
+2024-09-09,Furniture,7,700,Google Ads
+2024-09-09,Clothing,18,450,Social Media
+2024-09-10,Books,20,300,Direct
+2024-09-10,Electronics,12,1440,Organic Search
